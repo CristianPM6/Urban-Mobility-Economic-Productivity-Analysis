@@ -59,7 +59,7 @@ To access the notebook on GitHub:
 - 🔢 NumPy
 - 📊 Matplotlib
 - 🎨 Seaborn
-- ☁️ Google Colab
+
 
 ## 📈 Business Focus
 
