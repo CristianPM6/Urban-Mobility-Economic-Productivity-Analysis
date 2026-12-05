@@ -26,8 +26,13 @@ The analysis focuses on **2024** and uses Python to perform data cleaning, trans
 
 ## ▶️ How to Open the Notebook in Google Colab
 
-1. Open the `.ipynb` file on GitHub.
-2. Click **Open in Colab**.
+You can access and run the complete analysis directly in Google Colab:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CristianPM6/Urban-Mobility-Economic-Productivity/blob/main/labd_mobility_economy_project.ipynb)
+
+Alternatively, you can access the notebook on GitHub:
+
+📓 [View Jupyter Notebook](https://github.com/CristianPM6/Urban-Mobility-Economic-Productivity/blob/main/labd_mobility_economy_project.ipynb)
 
 ## 📘 How to Reproduce the Analysis
 
